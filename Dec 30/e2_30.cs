@@ -1,101 +1,109 @@
 ﻿using System;
 
-class exercises30
+class e2_30
 {
+
     static void Main()
     {
-        //1.to create a list, add 10 mos and print numbers divisible by 3
-        List<int> numbers = new List<int>() { 3, 5, 9, 10, 12, 13, 15, 17, 18, 20 };
-        Console.WriteLine("Nos diviisible by 3:");
-        foreach (int n in numbers)
-        {
-            if (n % 3 == 0)
-                Console.WriteLine(n);
-        }
+        //1.create a stack,push 5 nos,print
+        Stack<int> stack = new Stack<int>();
+        stack.Push(10);
+        stack.Push(20);
+        stack.Push(30);
+        stack.Push(40);
+        stack.Push(50);
 
-        //2.remove a duplicate values and display updated list
-        List<int> listwithDuplicates = new List<int>() { 2, 4, 5, 5, 6, 7, 8, 8 };
-        List<int> uniqueList = new List<int>();
-        foreach (int n in listwithDuplicates)
-        {
-            if (!uniqueList.Contains(n))
-                uniqueList.Add(n);
-        }
-        Console.WriteLine("List after removing duplicates:");
-        foreach (int n in uniqueList)
+        foreach (int n in stack)
             Console.WriteLine(n);
 
-        //3.largest and smaleest without max and min
-        List<int> ele = new List<int>() { 2, 4, 5, 6, 8, 18 };
-        int smallest = ele[0];
-        int largest = ele[0];
 
-        foreach (int e in ele)
+        //2.pop the top element and display the rest
+
+        stack.Pop();
+
+        Console.WriteLine("stack after Pop:");
+        foreach (int n in stack)
+            Console.WriteLine(n);
+
+        //3.peek the top element
+        int top = stack.Peek();
+        Console.WriteLine("top element = {top}");
+
+
+        //4.check empty before pop
+        if (stack.Count > 0)
         {
-            if (e < smallest)
-                smallest = e;
-            if (e > largest)
-                largest = e;
-           
+            stack.Pop();
+            Console.WriteLine("Pop done ");
+
         }
-        Console.WriteLine("smallest = {smallest} ,largest = { largest}");
-
-        //4.Dictionary with id & price - total value
-        Dictionary<int, int> products = new Dictionary<int, int>()
+        else
         {
-            {1, 100 },
-            {2, 200 },
-            {3, 300 },
-            {4,400 }
-        };
-        int totalPrice = 0;
-        foreach (var item in products)
-            totalPrice += item.Value;
-        Console.WriteLine("Total price of all products = {totalPrice}");
-
-        //5.highest marks
-        Dictionary<string, int> studentMarks = new Dictionary<string, int>()
-        {
-            {"Riya", 88 },
-            {"Amit", 92 },
-            {"John", 76 },
-            {"Neha", 95 }
-        };
-        string topper = "";
-        int highestMarks = 0;
-        foreach(var s in studentMarks)
-        {
-            if(s.Value > highestMarks)
-            {
-                highestMarks = s.Value;
-                topper = s.Key;
-
-            }
-                
+            Console.WriteLine("stack is empty");
 
 
         }
-        Console.WriteLine("Topper = {topper}, Marks = {highestMarks}");
 
-        //6.count frequnecy of each character in string
-        string text = "programming";
-        Dictionary<char, int> freq = new Dictionary<char, int>();
-        foreach (char ch in text)
+        //5.reverse a string
+        string text = "Hello world";
+        Stack<char> schar = new Stack<char>();
+        foreach (char c in text)
+            schar.Push(c);
+        string reversed = "";
+        while (schar.Count > 0)
         {
-            if (freq.ContainsKey(ch))
-                freq[ch]++;
-            else
-                freq.Add(ch, 1);
+            reversed += schar.Pop();
+
         }
-        Console.WriteLine("Character Frequency:");
-        foreach (var item in freq)
+        Console.Write("reversed string :{reversed}");
+
+        //6.create a queue,enqueue 5 nos ,print
+        Queue<int> queue = new Queue<int>();
+        queue.Enqueue(5);
+        queue.Enqueue(10);
+        queue.Enqueue(20);
+        queue.Enqueue(30);
+        queue.Enqueue(50);
+        foreach (int n in queue)
+            Console.WriteLine(n);
+
+        //7.dequeue 2 elements and print remaining
+        queue.Dequeue();
+        queue.Dequeue();
+        foreach (int n in queue)
         {
-            Console.WriteLine(item.Key + " = " + item.Value);
+            Console.WriteLine(n);
         }
 
+        //8.Peek the front element without removing
+        int front = queue.Peek();
+        Console.WriteLine("Front element = {front}");
 
+        //9. check empty before dequeue
+        if (queue.Count > 0)
+        {
+            queue.Dequeue();
+            Console.WriteLine("Dequeue successful");
+
+        }
+        else
+        {
+            Console.WriteLine("Queue is empty");
+        }
+
+        //10.simulate printer queue
+        Queue<string> pqueue = new Queue<string>();
+        pqueue.Enqueue("doc1.pdf");
+        pqueue.Enqueue("doc2.pdf");
+        pqueue.Enqueue("class.xlsx");
+
+        while (pqueue.Count > 0)
+        {
+
+            string doc = pqueue.Dequeue();
+            Console.WriteLine("processing: " + doc);
+        }
     }
-
 
 }
 
