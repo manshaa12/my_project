@@ -4,7 +4,15 @@ using System.Text;
 
 namespace ConsoleApp4
 {
-    internal class Employee
+    class Employee
     {
+        public int EmpId;
+        public string  EmpName;
+
+        public void Display()
+        {
+
+            Console.WriteLine($"EmpId: {EmpId}, EmpName : {EmpName}");
+        }
     }
 }
