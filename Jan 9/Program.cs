@@ -1,38 +1,32 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Reflection;
-using System.Text;
+using Microsoft.Data.SqlClient;
 
-namespace ConsoleApp4
+class Program
 {
-    class Program
+    static void Main()
     {
-        //static void Main()
-        //{
-        //    Type type = typeof(ConsoleApp4.Student);
-        //    object obj = Activator.CreateInstance(type);
+        string connectionString =
+            "Server=localhost;Database=StudentDB;Trusted_Connection=True;TrustServerCertificate=True;";
 
-        //    FieldInfo idField = type.GetField("Id");
-        //    FieldInfo nameField = type.GetField("Name");
-        //    idField.SetValue(obj, 1);
-        //    nameField.SetValue(obj, "Rahul");
+        SqlConnection con = new SqlConnection(connectionString);
+        con.Open();
 
-        //    MethodInfo displayMethod = type.GetMethod("Display");
-        //    displayMethod.Invoke(obj, null);
-        //}
-        static void Main()
+        SqlCommand cmd = new SqlCommand("SELECT * FROM Students", con);
+        SqlDataReader dr = cmd.ExecuteReader();
+
+        Console.WriteLine("Student Details:");
+        Console.WriteLine("----------------");
+
+        while (dr.Read())
         {
-            Type type = typeof(ConsoleApp4.Employee);
-            object obj = Activator.CreateInstance(type);
-
-            FieldInfo idField = type.GetField("EmpId");
-            FieldInfo nameField = type.GetField("EmpName");
-
-            idField.SetValue(obj, 101);
-            nameField.SetValue(obj, "Sneha");
-
-            MethodInfo displayMethod = type.GetMethod("Display");
-            displayMethod.Invoke(obj, null);
+            Console.WriteLine(
+                dr["StudentID"] + "  " +
+                dr["StudentName"] + "  " +
+                dr["Age"] + "  " +
+                dr["Course"]
+            );
         }
+
+        con.Close();
     }
 }
