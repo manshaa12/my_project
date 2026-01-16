@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|c:\\wipro_training\\my_project\\jan 16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|c:\\wipro_training\\my_project\\jan 16\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|c:\\wipro_training\\my_project\\jan 16\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|c:\\wipro_training\\my_project\\jan 16\\consoleapp5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{28C5AF96-4E0C-11E4-D773-FDBBA90577A7}|ConsoleApp5.csproj|solutionrelative:consoleapp5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T07:03:33.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T07:03:20.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:40:43.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsoleApp5",
+              "DocumentMoniker": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\ConsoleApp5.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp5.csproj",
+              "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\ConsoleApp5.csproj",
+              "RelativeToolTip": "ConsoleApp5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-16T05:40:29.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

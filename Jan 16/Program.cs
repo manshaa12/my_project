@@ -6,11 +6,21 @@ using Microsoft.EntityFrameworkCore;
 
 namespace ConsoleApp5;
 
-public partial class Program
+class Program
 {
     static void Main()
     {
-        Console.WriteLine("helooworld");
+      using (var context = new NorthwinddbContext())
+        {
+            var customers = context.Customers
+                      .Where(c => c.Country == "Germany")
+                      .ToList(); //EF will write the query
+
+            foreach (var c in customers)
+            {
+                Console.WriteLine(c.CompanyName);
+            }
+        }
     }
 
 }
