@@ -62,7 +62,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T05:40:43.607Z",
               "EditorCaption": ""
@@ -70,15 +70,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ConsoleApp5",
+              "Title": "ConsoleApp5.csproj",
               "DocumentMoniker": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\ConsoleApp5.csproj",
               "RelativeDocumentMoniker": "ConsoleApp5.csproj",
               "ToolTip": "C:\\WIPRO_TRAINING\\my_project\\Jan 16\\ConsoleApp5.csproj",
               "RelativeToolTip": "ConsoleApp5.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-16T05:40:29.452Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T05:40:29.452Z"
             }
           ]
         }
